@@ -56,4 +56,4 @@ I hunt for vulnerabilities where they start — in the source. My work centers o
   <img src="https://github-readme-stats.vercel.app/api?username=CstCamaro&show_icons=true&hide=issues&hide_rank=true&card_width=450" alt="GitHub stats">
 </p>
 
-<p align="center"><i>Find a bug where it's born — in the code.</i></p>
+<p align="center"><i>Look is my dad.</i></p>
