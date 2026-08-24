@@ -53,7 +53,9 @@ I hunt for vulnerabilities where they start — in the source. My work centers o
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CstCamaro&show_icons=true&hide=issues&hide_rank=true&card_width=450" alt="GitHub stats">
+  <img src="https://img.shields.io/github/followers/CstCamaro?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=2b7489" alt="Followers">
+  <img src="https://img.shields.io/github/stars/CstCamaro?style=for-the-badge&logo=github&logoColor=white&label=Stars&color=8250df" alt="Stars">
+  <img src="https://komarev.com/ghpvc/?username=CstCamaro&style=for-the-badge&color=b1361e&label=Profile+Views" alt="Profile views">
 </p>
 
 <p align="center"><i>Look is my dad.</i></p>
