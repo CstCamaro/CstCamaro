@@ -36,18 +36,6 @@ I hunt for vulnerabilities where they start — in the source. My work centers o
 
 ---
 
-### 🛠️ Selected Projects
-
-| Project | Description |
-|---------|-------------|
-| **[TweetTrace](https://github.com/CstCamaro/TweetTrace)** ⭐23 | Open-source Chrome extension that records and lets you search/filter the tweets you visit — privacy-preserving, all data kept local. |
-| **[MindSpace](https://github.com/CstCamaro/MindSpace)** | Local-first, drag-and-drop diagram workbench — mind maps, network topology and flowcharts in the browser. React + Vite + xyflow + Dexie. |
-| **[Hunter](https://github.com/CstCamaro/Hunter)** | A bug-hunter platform for organizing and tracking security research workflow. |
-
-> 🔒 Plus private tooling I maintain: an **LLM-assisted SAST audit harness** (tree-sitter code indexing + recon over APK/JS + agentic auditing) and a **bug-bounty MCP server**.
-
----
-
 ### 🧰 Toolbox
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
